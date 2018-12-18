@@ -1,1 +1,1 @@
-* **Algorithme de comptage de points de Schoof**
+# * **Algorithme de comptage de points de Schoof**
